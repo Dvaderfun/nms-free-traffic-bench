@@ -1,0 +1,12 @@
+# UA-DETRAC in YOLO format. Convert official XML annotations to YOLO txt,
+# organize as images/{train5,val,test}, labels/{train5,val,test}.
+# train5 = every 5th frame of the 44 train sequences (see splits/train.txt).
+path: /path/to/detrac
+train: images/train5
+val: images/val
+test: images/test
+names:
+  0: car
+  1: bus
+  2: van
+  3: others
